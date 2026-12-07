@@ -1,0 +1,69 @@
+{
+  "title": "Shotmint Agent Toolkit Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "operation": {
+      "title": "Operation",
+      "type": "string",
+      "description": "Which Shotmint capability to run.",
+      "enum": [
+        "scrape",
+        "map",
+        "crawl",
+        "audit",
+        "brand",
+        "pdf_extract_ocr",
+        "screenshot",
+        "pdf",
+        "diagram",
+        "email_parse"
+      ],
+      "enumTitles": [
+        "Scrape URL to Markdown + HTML Tables JSON + JSON-LD",
+        "Map Website URLs & Sitemaps",
+        "Crawl Website (Multi-Page RAG Markdown)",
+        "Frontend QA Audit (Desktop 1280px + Mobile 390px + Console/Overflow)",
+        "Brand Kit Extraction (SVG Logos, CSS Colors, Fonts, Socials)",
+        "PDF Text Extraction & Tesseract OCR (up to 50 MB)",
+        "Chromium Screenshot (PNG / JPEG / WebP, Ad/Cookie Blocking)",
+        "URL or HTML to PDF (A4 / Letter, Print or Screen CSS)",
+        "Mermaid v11 / GraphViz DOT Diagram Render",
+        "Raw Email (.eml / RFC 5322) to Markdown + 2FA OTP & Links"
+      ],
+      "default": "scrape",
+      "editor": "select"
+    },
+    "url": {
+      "title": "Target URL or Domain",
+      "type": "string",
+      "description": "Single public HTTP(S) URL (or domain for brand extraction, or PDF URL for OCR).",
+      "default": "https://example.com",
+      "editor": "textfield"
+    },
+    "urls": {
+      "title": "Batch URLs (optional)",
+      "type": "array",
+      "description": "Optional list of URLs or domains to process sequentially in one run (overrides single URL if provided).",
+      "editor": "stringList",
+      "default": []
+    },
+    "options": {
+      "title": "Extra JSON Options",
+      "type": "object",
+      "description": "Optional parameters forwarded directly to Shotmint (e.g. include_tables, max_pages, ocr, lang, full_page, block_ads, code, raw).",
+      "default": {},
+      "editor": "json"
+    },
+    "shotmintApiKey": {
+      "title": "Custom Shotmint API Key (optional)",
+      "type": "string",
+      "description": "Leave blank to use this Actor's built-in Shotmint credits automatically.",
+      "editor": "textfield",
+      "isSecret": true
+    }
+  },
+  "required": [
+    "operation"
+  ]
+}
