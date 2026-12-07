@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Shotmint Agent Toolkit Output",
+  "description": "Structured JSON results pushed to the default dataset for each Shotmint operation.",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Results Overview",
+      "description": "Default dataset items containing operation, target, status, and result payload.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

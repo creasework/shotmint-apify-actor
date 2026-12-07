@@ -1,0 +1,71 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "operation": {
+        "type": "string",
+        "title": "Operation",
+        "description": "The Shotmint operation that was executed (scrape, map, crawl, audit, brand, pdf_extract_ocr, screenshot, pdf, diagram, email_parse)."
+      },
+      "target": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "title": "Target",
+        "description": "Target URL or domain processed."
+      },
+      "status": {
+        "type": "string",
+        "title": "Status",
+        "description": "Execution status (ok)."
+      },
+      "result": {
+        "type": "object",
+        "title": "Result",
+        "description": "Structured JSON response returned by the Shotmint API."
+      }
+    },
+    "required": [
+      "operation",
+      "status",
+      "result"
+    ]
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "operation",
+          "target",
+          "status",
+          "result"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "operation": {
+            "label": "Operation",
+            "format": "text"
+          },
+          "target": {
+            "label": "Target",
+            "format": "link"
+          },
+          "status": {
+            "label": "Status",
+            "format": "text"
+          },
+          "result": {
+            "label": "Result",
+            "format": "object"
+          }
+        }
+      }
+    }
+  }
+}
