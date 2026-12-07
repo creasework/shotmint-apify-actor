@@ -1,0 +1,15 @@
+{
+  "name": "shotmint-apify-actor",
+  "version": "1.0.0",
+  "description": "Shotmint All-in-One Web Scraping, QA Audit, Brand Kit, PDF OCR, Screenshot & Diagram Apify Actor",
+  "type": "commonjs",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.0"
+  },
+  "author": "Creasework <hello@creasework.com>",
+  "license": "MIT"
+}
