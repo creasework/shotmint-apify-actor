@@ -66,7 +66,7 @@ Running recurring jobs, high-volume pipelines, or scheduled captures? Connect **
 | **Free** | €0 | — | 15 | 1 (weekly/monthly) | Instant key (`POST /v1/keys/free`), no card |
 | **Starter** | €15/mo | €150/yr | 3,000 | 3 (daily+) | All 51 MCP tools & APIs, 10 watchdog monitors |
 | **Pro** *(Most Popular)* | €39/mo | €390/yr | 15,000 | 30 | **ProofVault RFC 3161 archives (12-mo retention)**, visual diffs, 50 watchdogs |
-| **Agency** | €129/mo | €1,290/yr | 75,000 | 200 | **ProofVault RFC 3161 archives (36-mo retention)**, 200 watchdogs, priority queue |
+| **Agency** | €129/mo | €1,290/yr | 75,000 | 200 | **ProofVault RFC 3161 archives (36-mo retention)**, 200 watchdogs |
 
 - **Start Pro instantly (1-click Stripe Checkout):** https://shotmint.creasework.com/buy/instant?pack=pro_monthly&ref=apify
 - **Start Starter instantly (1-click Stripe Checkout):** https://shotmint.creasework.com/buy/instant?pack=starter_monthly&ref=apify
@@ -99,3 +99,12 @@ curl -X POST https://shotmint.creasework.com/v1/pdf \
 - ProofVault RFC 3161 Compliance Archiving: https://shotmint.creasework.com/compliance-archive
 - API Documentation & OpenAPI: https://shotmint.creasework.com/docs
 - Support: hello@creasework.com
+
+---
+
+## Creasework B2B Suite & Founding Rate
+
+- **Shotmint Direct (20% off first 3 months auto-applied at checkout via `FOUNDING20`):** [shotmint.creasework.com/pricing](https://shotmint.creasework.com/pricing?ref=apify)
+- **6 Sibling Live B2B APIs:** [DocParse](https://docparse.creasework.com/pricing?ref=apify) (Invoice OCR / FEC) · [VatProof](https://vatproof.creasework.com/pricing?ref=apify) (EU VAT / SIRET / Factur-X) · [LeadLens](https://leadlens.creasework.com/pricing?ref=apify) (B2B Enrichment) · [GeoPulse](https://geopulse.creasework.com/pricing?ref=apify) (AI-SEO / `llms.txt`) · [ShipCheck](https://shipcheck.creasework.com/pricing?ref=apify) (Site Audit / CI) · [RegWatch](https://regwatch.creasework.com/pricing?ref=apify) (Pricing / ToS Diff)
+- **All-Access Agency Pass (€199/mo · all 7 APIs / 81 MCP tools):** [creasework.com/#agency-pass](https://creasework.com/#agency-pass)
+- **RapidAPI Marketplace (8 Public APIs):** [rapidapi.com/team/creasework-creasework-default](https://rapidapi.com/team/creasework-creasework-default)
