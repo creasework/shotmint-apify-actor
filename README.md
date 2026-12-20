@@ -2,6 +2,8 @@
 
 Run **10 deterministic Chromium, Document, Brand & Visual operations** from one lightweight Apify Actor — zero browser maintenance, zero proxy headaches, clean structured JSON output ready for AI agents, RAG pipelines, n8n, Make, and LangChain.
 
+Operated by **Creasework** (`hello@creasework.com`).
+
 ## Supported Operations
 
 | Operation | What it does |
@@ -53,8 +55,47 @@ Run **10 deterministic Chromium, Document, Brand & Visual operations** from one 
 }
 ```
 
-## Powered by Shotmint
+## Pricing & Direct Recurring Plans (Zero Apify Compute Overhead)
 
-- Full REST API & 54-tool Remote MCP Server: https://shotmint.creasework.com
-- API Documentation: https://shotmint.creasework.com/docs
+This Actor uses transparent **Apify Pay-per-Event (PPE)** billing — you are only charged for successful operations.
+
+Running recurring jobs, high-volume pipelines, or scheduled captures? Connect **directly to Shotmint** for predictable flat monthly billing (save **2 months on annual**), **zero Apify compute overhead**, built-in **Scheduled Snapshots**, **ProofVault RFC 3161 Compliance Archives**, and **1-click OAuth 2.1 MCP access**:
+
+| Plan | Monthly | Annual (2 mo free) | Credits / mo | Scheduled Snapshots | Highlights |
+| --- | ---: | ---: | ---: | ---: | --- |
+| **Free** | €0 | — | 15 | 1 (weekly/monthly) | Instant key (`POST /v1/keys/free`), no card |
+| **Starter** | €15/mo | €150/yr | 3,000 | 3 (daily+) | All 51 MCP tools & APIs, 10 watchdog monitors |
+| **Pro** *(Most Popular)* | €39/mo | €390/yr | 15,000 | 30 | **ProofVault RFC 3161 archives (12-mo retention)**, visual diffs, 50 watchdogs |
+| **Agency** | €129/mo | €1,290/yr | 75,000 | 200 | **ProofVault RFC 3161 archives (36-mo retention)**, 200 watchdogs, priority queue |
+
+- **Start Pro instantly (1-click Stripe Checkout):** https://shotmint.creasework.com/buy/instant?pack=pro_monthly&ref=apify
+- **Start Starter instantly (1-click Stripe Checkout):** https://shotmint.creasework.com/buy/instant?pack=starter_monthly&ref=apify
+- **Compare all plans & annual billing (+ prepaid €9/€29/€79 packs):** https://shotmint.creasework.com/pricing
+
+### What's Included on Direct Shotmint Plans
+- **Scheduled Snapshots & Visual Diff (`/snapshot-watch`):** Automate recurring URL-to-PDF, full-page screenshot, and pixel-by-pixel diff captures with webhook alerts — no external cron required. Manage live at https://shotmint.creasework.com/schedules.
+- **ProofVault RFC 3161 Compliance Archiving (`/compliance-archive`):** Full-page PNG + A4 PDF + raw served HTML + rendered DOM + headers + SHA-256 manifest + independent `freetsa.org` RFC 3161 timestamp + offline OpenSSL verification & `/verify/:id` proof page *(technical capture with independent timestamp — not a notary, bailiff, or eIDAS-qualified timestamp)*.
+- **51-Tool Remote OAuth 2.1 MCP Server (`/mcp-server`):** Connect Claude Desktop, Cursor, Windsurf, or custom AI agents directly to `https://shotmint.creasework.com/mcp` (Streamable HTTP, zero local Playwright containers).
+
+## Direct API Quick Start (< 60 Seconds)
+
+```bash
+# 1. Mint a free API key (15 credits/month, no signup or card)
+curl -X POST https://shotmint.creasework.com/v1/keys/free
+
+# 2. Render any URL to print-ready A4 PDF
+curl -X POST https://shotmint.creasework.com/v1/pdf \
+  -H "X-API-Key: YOUR_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"url":"https://example.com","format":"A4","print_background":true}' \
+  --output page.pdf
+```
+
+## Powered by Shotmint (Creasework)
+
+- Pricing & Direct Subscriptions: https://shotmint.creasework.com/pricing
+- 51-Tool Remote MCP Server (OAuth 2.1): https://shotmint.creasework.com/mcp-server
+- Scheduled Snapshots & Visual Diff: https://shotmint.creasework.com/snapshot-watch
+- ProofVault RFC 3161 Compliance Archiving: https://shotmint.creasework.com/compliance-archive
+- API Documentation & OpenAPI: https://shotmint.creasework.com/docs
 - Support: hello@creasework.com
