@@ -61,16 +61,15 @@ This Actor uses transparent **Apify Pay-per-Event (PPE)** billing — you are on
 
 Running recurring jobs, high-volume pipelines, or scheduled captures? Connect **directly to Shotmint** for predictable flat monthly billing (save **2 months on annual**), **zero Apify compute overhead**, built-in **Scheduled Snapshots**, **ProofVault RFC 3161 Compliance Archives**, and **1-click OAuth 2.1 MCP access**:
 
-| Plan | Monthly | Annual (2 mo free) | Credits / mo | Scheduled Snapshots | Highlights |
+| Plan | Monthly *(FOUNDING20 × 3 mo)* | Annual (2 mo free) | Credits / mo | Scheduled Snapshots | Highlights |
 | --- | ---: | ---: | ---: | ---: | --- |
 | **Free** | €0 | — | 15 | 1 (weekly/monthly) | Instant key (`POST /v1/keys/free`), no card |
-| **Starter** | €15/mo | €150/yr | 3,000 | 3 (daily+) | All 51 MCP tools & APIs, 10 watchdog monitors |
-| **Pro** *(Most Popular)* | €39/mo | €390/yr | 15,000 | 30 | **ProofVault RFC 3161 archives (12-mo retention)**, visual diffs, 50 watchdogs |
-| **Agency** | €129/mo | €1,290/yr | 75,000 | 200 | **ProofVault RFC 3161 archives (36-mo retention)**, 200 watchdogs |
+| **Starter** | **€12/mo** *(reg. €15)* | €150/yr | 3,000 | 3 (daily+) | All 51 MCP tools & APIs, 10 watchdog monitors |
+| **Pro** *(Most Popular)* | **€31.20/mo** *(reg. €39)* | €390/yr | 15,000 | 30 | **ProofVault RFC 3161 archives (12-mo retention)**, visual diffs, 50 watchdogs |
+| **Agency** | **€103.20/mo** *(reg. €129)* | €1,290/yr | 75,000 | 200 | **ProofVault RFC 3161 archives (36-mo retention)**, 200 watchdogs |
 
-- **Start Pro instantly (1-click Stripe Checkout):** https://shotmint.creasework.com/buy/instant?pack=pro_monthly&ref=apify
-- **Start Starter instantly (1-click Stripe Checkout):** https://shotmint.creasework.com/buy/instant?pack=starter_monthly&ref=apify
-- **Compare all plans & annual billing (+ prepaid €9/€29/€79 packs):** https://shotmint.creasework.com/pricing
+- **Compare & subscribe (`FOUNDING20` auto-applied):** [Starter €12/mo](https://shotmint.creasework.com/pricing?ref=apify) · [**Pro €31.20/mo**](https://shotmint.creasework.com/pricing?ref=apify) · [Agency €103.20/mo](https://shotmint.creasework.com/pricing?ref=apify)
+- **One-off jobs from €3** (+ prepaid packs €9 / €29 / €79, never expire): https://shotmint.creasework.com/pricing?ref=apify
 
 ### What's Included on Direct Shotmint Plans
 - **Scheduled Snapshots & Visual Diff (`/snapshot-watch`):** Automate recurring URL-to-PDF, full-page screenshot, and pixel-by-pixel diff captures with webhook alerts — no external cron required. Manage live at https://shotmint.creasework.com/schedules.
@@ -106,5 +105,5 @@ curl -X POST https://shotmint.creasework.com/v1/pdf \
 
 - **Shotmint Direct (20% off first 3 months auto-applied at checkout via `FOUNDING20`):** [shotmint.creasework.com/pricing](https://shotmint.creasework.com/pricing?ref=apify)
 - **6 Sibling Live B2B APIs:** [DocParse](https://docparse.creasework.com/pricing?ref=apify) (Invoice OCR / FEC) · [VatProof](https://vatproof.creasework.com/pricing?ref=apify) (EU VAT / SIRET / Factur-X) · [LeadLens](https://leadlens.creasework.com/pricing?ref=apify) (B2B Enrichment) · [GeoPulse](https://geopulse.creasework.com/pricing?ref=apify) (AI-SEO / `llms.txt`) · [ShipCheck](https://shipcheck.creasework.com/pricing?ref=apify) (Site Audit / CI) · [RegWatch](https://regwatch.creasework.com/pricing?ref=apify) (Pricing / ToS Diff)
-- **All-Access Agency Pass (€199/mo · all 7 APIs / 81 MCP tools):** [creasework.com/#agency-pass](https://creasework.com/#agency-pass)
+- **All-Access Agency Pass (€199/mo · all 7 APIs / 83 MCP tools):** [creasework.com/#agency-pass](https://creasework.com/#agency-pass)
 - **RapidAPI Marketplace (8 Public APIs):** [rapidapi.com/team/creasework-creasework-default](https://rapidapi.com/team/creasework-creasework-default)
